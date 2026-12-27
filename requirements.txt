@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+mplhep
+uproot
+awkward
+zfit
+tensorflow
+flavio
+pyyaml
+progressbar2
+# b2kstll (imported by the fit scripts) is not listed: it is not included here

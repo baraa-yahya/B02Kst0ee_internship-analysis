@@ -1,0 +1,6 @@
+*.pkl
+*.root
+__pycache__/
+.DS_Store
+*~
+\#*#
